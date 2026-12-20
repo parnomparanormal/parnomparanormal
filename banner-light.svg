@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="parnomparanormal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7fa"/>
+      <stop offset="1" stop-color="#fcdceb"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E0529C"/>
+      <stop offset="0.5" stop-color="#D6439A"/>
+      <stop offset="1" stop-color="#FF3F9E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF69B4" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FF69B4" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .title { font: 700 76px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1px; }
+      .tag   { font: 400 26px 'SFMono-Regular', Consolas, 'Courier New', monospace; fill: #7a2c57; opacity: .95; }
+      .small { font: 400 18px 'SFMono-Regular', Consolas, 'Courier New', monospace; fill: #b5427f; opacity: .8; }
+      @media (prefers-reduced-motion: reduce) { .anim { animation: none !important; } }
+      .float  { animation: float 6s ease-in-out infinite; }
+      .float2 { animation: float 8s ease-in-out infinite reverse; }
+      .twinkle{ animation: twinkle 3s ease-in-out infinite; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes float   { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+      @keyframes twinkle { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+      @keyframes blink   { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <circle cx="1040" cy="90" r="260" fill="url(#glow)"/>
+  <circle cx="160" cy="300" r="220" fill="url(#glow)"/>
+
+  <g class="anim float" fill="none" stroke="#E0529C" stroke-opacity=".35" stroke-width="2">
+    <circle cx="1120" cy="210" r="46"/>
+    <circle cx="1120" cy="210" r="70" stroke-opacity=".18"/>
+  </g>
+  <g class="anim float2" fill="#EF93C4" fill-opacity=".45">
+    <circle cx="980" cy="70" r="10"/>
+    <circle cx="1210" cy="80" r="6"/>
+    <circle cx="90" cy="70" r="8"/>
+  </g>
+
+  <g fill="#E0529C">
+    <path class="anim twinkle" d="M900 240 l5 -16 l5 16 l16 5 l-16 5 l-5 16 l-5 -16 l-16 -5z"/>
+    <path class="anim twinkle" style="animation-delay:1s" d="M1190 150 l4 -12 l4 12 l12 4 l-12 4 l-4 12 l-4 -12 l-12 -4z"/>
+    <path class="anim twinkle" style="animation-delay:2s" d="M70 200 l4 -12 l4 12 l12 4 l-12 4 l-4 12 l-4 -12 l-12 -4z"/>
+  </g>
+
+  <text x="640" y="150" text-anchor="middle" class="title" fill="url(#title)">parnomparanormal</text>
+  <text x="640" y="204" text-anchor="middle" class="tag">building things &amp; chasing the unexplained<tspan class="anim cursor" fill="#D6439A">_</tspan></text>
+  <text x="640" y="260" text-anchor="middle" class="small">~/github.com/parnomparanormal</text>
+</svg>
