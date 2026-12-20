@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Parnom 👋
 
-<!--
-**parnomparanormal/parnomparanormal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I love to Code
 
-Here are some ideas to get you started:
+## Currently working on
+- My life
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Learning
+- Operating Systems
+
+## Tech & tools
+`Python` `C` `C++`
+
+## Featured projects
+- Updating Soon
+- Updating Soon
+
+## Reach me
+- Updating Soon
+- Updating Soon
